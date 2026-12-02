@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante Sabor Nordestino | Self-service e à la carte no Parque Piauí, Teresina</title>
+<meta name="description" content="Comida de verdade, sabor de casa. Self-service no almoço (10h30 às 14h20) e à la carte à noite (17h às 23h), de terça a domingo. Espetos, burgers e brasa no Parque Piauí, Teresina. Peça delivery.">
+<meta property="og:title" content="Restaurante Sabor Nordestino">
+<meta property="og:description" content="Self-service no almoço, à la carte à noite. Espetos, burgers e brasa no Parque Piauí, Teresina.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fotos/capa.jpg">
+<meta name="theme-color" content="#3b2014">
+<!-- ⚠️ VERSÃO DE DEMONSTRAÇÃO: esta linha esconde o site do Google. APAGAR quando o cliente aprovar. -->
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Restaurante Sabor Nordestino",
+  "servesCuisine": ["Nordestina", "Self-service", "Espetos", "Hambúrgueres"],
+  "telephone": "+55-86-99974-9723",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Quadra 115, 10-B - Parque Piauí",
+    "addressLocality": "Teresina",
+    "addressRegion": "PI",
+    "postalCode": "64025-430",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:30","closes":"14:20"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"17:00","closes":"23:00"}
+  ],
+  "priceRange": "R$ 20–40",
+  "hasMenu": "https://pedido.anota.ai/loja/sabornordestino",
+  "sameAs": ["https://www.instagram.com/sabornordestinothe_/"]
+}
+</script>
+
+<style>
+:root{
+  --cafe:#3b2014; --cafe-esc:#24130b; --terra:#8a4a22; --laranja:#e8913a; --sol:#f4c242;
+  --cacto:#4f8a3c; --areia:#f8efe2; --areia2:#f0e1cb; --tinta:#2b1a12; --suave:#7b6355;
+  --verde:#1fa04a; --raio:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Outfit',system-ui,sans-serif;background:var(--areia);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Outfit',sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.script{font-family:'Kaushan Script',cursive;font-weight:400;letter-spacing:0}
+.container{width:min(1140px,100% - 36px);margin-inline:auto}
+.secao{padding:clamp(64px,9vw,104px) 0}
+.olho{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
+.olho::before{content:"🌵";font-size:.95rem;letter-spacing:0}
+.secao h2{font-size:clamp(2.3rem,5.4vw,3.7rem);margin-bottom:14px}
+.secao h2 .script{color:var(--laranja);font-size:1.12em}
+.intro{color:var(--suave);font-size:1.1rem;max-width:600px}
+.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:14px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.btn-laranja{background:var(--laranja);color:var(--cafe-esc)}
+.btn-laranja:hover{background:#f3a252}
+.btn-zap{background:var(--verde);color:#fff}
+.btn-contorno{border-color:rgba(248,239,226,.4);color:var(--areia)}
+.btn-contorno:hover{background:rgba(248,239,226,.1)}
+.btn-cafe{background:var(--cafe);color:var(--areia)}
+
+.foto{position:relative;overflow:hidden;border-radius:var(--raio);background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 14px,transparent 14px 28px),linear-gradient(160deg,var(--terra),var(--cafe))}
+.foto::before{content:attr(data-rotulo);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;color:rgba(248,239,226,.55);font-weight:600;font-size:.88rem}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:50;background:rgba(36,19,11,.95);backdrop-filter:blur(10px);color:var(--areia)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.marca{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}
+.cacto{font-size:1.7rem}
+.marca-texto{display:flex;flex-direction:column}
+.marca-sabor{font-family:'Kaushan Script',cursive;font-size:.95rem;color:var(--sol)}
+.marca-nome{font-family:'Kaushan Script',cursive;font-size:1.7rem;margin-top:-4px}
+.topo nav ul{display:flex;gap:28px;list-style:none}
+.topo nav a{text-decoration:none;font-weight:500;font-size:.95rem;opacity:.8}
+.topo nav a:hover{opacity:1;color:var(--sol)}
+.topo .btn{padding:10px 18px;font-size:.9rem;white-space:nowrap}
+@media(max-width:880px){.topo nav{display:none}}
+
+/* Capa */
+.hero{position:relative;overflow:hidden;color:var(--areia);background:radial-gradient(circle at 85% 15%,rgba(244,194,66,.35),transparent 30%),radial-gradient(ellipse at 10% 110%,rgba(232,145,58,.35),transparent 50%),linear-gradient(160deg,var(--cafe),var(--cafe-esc))}
+.hero-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:has(.hero-foto)::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,19,11,.93),rgba(36,19,11,.55))}
+.sol{position:absolute;right:8%;top:12%;width:130px;height:130px;border-radius:50%;background:var(--sol);box-shadow:0 0 80px rgba(244,194,66,.5);opacity:.9}
+.hero:has(.hero-foto) .sol{display:none}
+.hero .container{position:relative;z-index:2;padding:clamp(64px,9vw,110px) 0}
+.status{display:inline-flex;align-items:center;gap:10px;background:rgba(248,239,226,.08);border:1px solid rgba(248,239,226,.18);padding:8px 16px;border-radius:999px;font-size:.92rem;margin-bottom:26px}
+.ponto{width:9px;height:9px;border-radius:50%;background:var(--sol)}
+.status.aberto .ponto{background:#3ddc6b;box-shadow:0 0 0 4px rgba(61,220,107,.2)}
+.status.fechado .ponto{background:#f07167}
+.hero h1{font-size:clamp(3rem,7.6vw,6rem);max-width:12ch}
+.hero h1 .script{display:block;color:var(--sol);font-size:1.02em;line-height:1.2;margin-top:4px}
+.hero-sub{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:520px;margin:22px 0 34px;opacity:.88}
+.hero-botoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota-google{display:inline-flex;align-items:center;gap:10px;margin-top:38px;text-decoration:none;opacity:.92}
+.nota-google strong{font-size:1.5rem;font-weight:800}
+.estrelas{color:var(--sol);letter-spacing:2px}
+@media(max-width:700px){.sol{width:80px;height:80px;right:-20px;top:30px}}
+
+/* Dia e noite */
+.turnos{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;margin-top:48px;box-shadow:0 24px 60px rgba(59,32,20,.15)}
+.turno{padding:clamp(30px,5vw,52px);position:relative;overflow:hidden}
+.turno.dia{background:linear-gradient(160deg,#fff7e6,#fde3b0);color:var(--tinta)}
+.turno.noite{background:linear-gradient(160deg,#2e1a10,#150b06);color:var(--areia)}
+.turno .icone{font-size:2.6rem;margin-bottom:12px;display:block}
+.turno small{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;opacity:.75}
+.turno h3{font-size:clamp(2rem,4vw,2.8rem);margin:6px 0 4px}
+.turno .hora{font-family:'Kaushan Script',cursive;font-size:1.7rem;color:var(--terra);display:block;margin-bottom:14px}
+.turno.noite .hora{color:var(--sol)}
+.turno p{opacity:.85;max-width:380px}
+@media(max-width:760px){.turnos{grid-template-columns:1fr}}
+
+/* Também temos */
+.temos{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:16px;margin-top:44px}
+.card{background:#fff;border-radius:var(--raio);overflow:hidden;border:1px solid var(--areia2);display:flex;flex-direction:column}
+.card .foto{aspect-ratio:16/10;border-radius:0}
+.card-corpo{padding:20px 22px 24px}
+.card h3{font-size:1.45rem;margin-bottom:6px}
+.card p{color:var(--suave);font-size:.95rem}
+.card.destaque{grid-row:span 2;background:var(--cafe);color:var(--areia);border:0}
+.card.destaque .foto{aspect-ratio:auto;flex:1;min-height:260px}
+.card.destaque p{color:rgba(248,239,226,.78)}
+.preco{display:inline-block;margin-top:12px;background:var(--sol);color:var(--cafe-esc);font-weight:800;padding:6px 14px;border-radius:10px;font-size:1.05rem}
+.tag{display:inline-block;background:rgba(244,194,66,.18);color:var(--sol);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+@media(max-width:900px){.temos{grid-template-columns:1fr 1fr}.card.destaque{grid-column:span 2;grid-row:span 1}}
+@media(max-width:560px){.temos{grid-template-columns:1fr}.card.destaque{grid-column:span 1}}
+
+/* Delivery */
+.delivery{background:var(--laranja);border-radius:32px;padding:clamp(32px,6vw,60px);display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;color:var(--cafe-esc);position:relative;overflow:hidden}
+.delivery::after{content:"🛵";position:absolute;right:-10px;bottom:-30px;font-size:11rem;opacity:.15}
+.delivery h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:10px}
+.delivery h2 .script{color:#fff;display:block}
+.delivery p{font-size:1.1rem;font-weight:500;margin-bottom:24px;max-width:520px}
+.delivery .hero-botoes{position:relative;z-index:1}
+.info-del{display:grid;gap:12px;position:relative;z-index:1}
+.info-del div{background:rgba(255,255,255,.35);border-radius:16px;padding:16px 20px;font-weight:600}
+.info-del strong{display:block;font-size:1.5rem;font-weight:800}
+@media(max-width:860px){.delivery{grid-template-columns:1fr}}
+
+/* Espaço */
+.espaco{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.amb{border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--areia2)}
+.amb .foto{aspect-ratio:16/10;border-radius:0}
+.amb-corpo{padding:22px 24px 26px;display:flex;gap:16px;align-items:flex-start}
+.amb-corpo span{font-size:2rem}
+.amb h3{font-size:1.5rem;margin-bottom:4px}
+.amb p{color:var(--suave)}
+@media(max-width:760px){.espaco{grid-template-columns:1fr}}
+
+/* Avaliações */
+.avaliacoes{background:var(--cafe);color:var(--areia)}
+.avaliacoes .olho{color:var(--sol)}
+.aval-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,7vw,90px);align-items:center}
+.nota-grande{text-align:center}
+.nota-grande strong{display:block;font-size:clamp(5.5rem,14vw,8.5rem);font-weight:800;line-height:.9;color:var(--sol)}
+.nota-grande .estrelas{font-size:1.5rem;display:block;margin:8px 0}
+.nota-grande span{opacity:.75}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 16px}
+.chips span{border:1px solid rgba(244,194,66,.4);padding:9px 16px;border-radius:999px;font-weight:500}
+.fonte{font-size:.85rem;opacity:.6;margin-bottom:24px}
+@media(max-width:760px){.aval-grid{grid-template-columns:1fr}}
+
+/* Horário e local */
+.info-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:20px;margin-top:44px}
+.cartao{background:#fff;border-radius:var(--raio);padding:28px;border:1px solid var(--areia2)}
+.cartao h3{font-size:1.6rem;margin-bottom:16px}
+.horarios{width:100%;border-collapse:collapse;font-size:.95rem}
+.horarios th{text-align:right;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);padding:0 8px 8px;font-weight:700}
+.horarios th:first-child{text-align:left}
+.horarios td{padding:10px 8px;border-top:1px solid var(--areia2)}
+.horarios td:not(:first-child){text-align:right;font-weight:600}
+.horarios tr.hoje td{background:rgba(244,194,66,.22)}
+.horarios .fechado{color:#c0392b}
+.contatos{display:grid;gap:16px;margin-bottom:20px}
+.contato{display:flex;gap:12px;align-items:flex-start}
+.contato svg{flex:none;width:22px;height:22px;color:var(--terra);margin-top:2px}
+.contato strong{display:block}
+.contato a,.contato span{color:var(--suave);text-decoration:none}
+.contato a:hover{color:var(--terra)}
+.mapa{border-radius:16px;overflow:hidden;margin-top:20px;background:var(--areia2)}
+.mapa iframe{width:100%;height:270px;border:0;display:block}
+@media(max-width:860px){.info-grid{grid-template-columns:1fr}}
+
+.chamada{text-align:center;padding:clamp(64px,9vw,100px) 0;background:linear-gradient(180deg,var(--areia),var(--areia2))}
+.chamada h2{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:10px}
+.chamada h2 .script{color:var(--laranja)}
+.chamada p{color:var(--suave);font-size:1.12rem;margin-bottom:30px}
+.chamada .hero-botoes{justify-content:center}
+
+footer{background:var(--cafe-esc);color:rgba(248,239,226,.72);padding:44px 0 100px;font-size:.92rem}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end}
+footer .marca{color:var(--areia);margin-bottom:12px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--sol)}
+.credito{font-size:.8rem;opacity:.7}
+
+.zap-flutuante{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .15s}
+.zap-flutuante:hover{transform:scale(1.07)}
+.zap-flutuante svg{width:30px;height:30px}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="container">
+    <a class="marca" href="#inicio" aria-label="Sabor Nordestino, início">
+      <span class="cacto" aria-hidden="true">🌵</span>
+      <span class="marca-texto"><span class="marca-sabor">Sabor</span><span class="marca-nome">Nordestino</span></span>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="#espaco">Espaço</a></li>
+        <li><a href="#horario">Horário</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-laranja" href="https://pedido.anota.ai/loja/sabornordestino" target="_blank" rel="noopener">Pedir delivery</a>
+  </div>
+</header>
+
+<main>
+
+<!-- CAPA -->
+<section class="hero" id="inicio">
+  <!-- 📷 fotos/capa.jpg (área externa à noite ou o buffet) -->
+  <img class="hero-foto" src="fotos/capa.jpg" alt="" onerror="this.remove()">
+  <div class="sol" aria-hidden="true"></div>
+  <div class="container">
+    <p class="status" id="status"><span class="ponto"></span><span id="status-texto">Terça a domingo</span></p>
+    <h1>Comida de verdade, <span class="script">sabor de casa</span></h1>
+    <p class="hero-sub">Self-service no almoço, à la carte à noite, espetos, burgers e brasa. No Parque Piauí, em Teresina.</p>
+    <div class="hero-botoes">
+      <a class="btn btn-laranja" href="https://pedido.anota.ai/loja/sabornordestino" target="_blank" rel="noopener">
+        <svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Pedir delivery
+      </a>
+      <a class="btn btn-contorno" href="#cardapio">Ver o que tem</a>
+    </div>
+    <a class="nota-google" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Sabor+Nordestino+Parque+Piau%C3%AD+Teresina" target="_blank" rel="noopener">
+      <strong>4,6</strong><span class="estrelas" aria-hidden="true">★★★★★</span><span>873 avaliações no Google</span>
+    </a>
+  </div>
+</section>
+
+<!-- DIA E NOITE -->
+<section class="secao" id="cardapio">
+  <div class="container">
+    <p class="olho">O que fazemos</p>
+    <h2>Boa comida, <span class="script">dia e noite</span></h2>
+    <p class="intro">Dois jeitos de aproveitar o Sabor Nordestino, de terça a domingo.</p>
+
+    <div class="turnos">
+      <div class="turno dia">
+        <span class="icone" aria-hidden="true">☀️</span>
+        <small>Almoço</small>
+        <h3>Self-service</h3>
+        <span class="hora">10h30 às 14h20</span>
+        <p>Variedade, comida fresquinha e aquele tempero caseiro que faz toda a diferença. Monte seu prato à vontade.</p>
+      </div>
+      <div class="turno noite">
+        <span class="icone" aria-hidden="true">🌙</span>
+        <small>Jantar</small>
+        <h3>À la carte</h3>
+        <span class="hora">17h às 23h</span>
+        <p>Pratos pra dividir, espetos, burgers artesanais e tira-gostos, pra reunir quem você gosta.</p>
+      </div>
+    </div>
+
+    <div class="temos">
+      <article class="card destaque">
+        <!-- 📷 fotos/picanha.jpg -->
+        <figure class="foto" data-rotulo="Foto da picanha"><img src="fotos/picanha.jpg" alt="Picanha importada" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-corpo">
+          <span class="tag">Destaque da noite</span>
+          <h3>Picanha importada (500g)</h3>
+          <p>Com Maria Isabel, macaxeira, farofa, cebola, vinagrete e pão de alho.</p>
+          <span class="preco">R$ 120,00</span>
+        </div>
+      </article>
+      <article class="card">
+        <!-- 📷 fotos/espetos.jpg -->
+        <figure class="foto" data-rotulo="Foto dos espetos"><img src="fotos/espetos.jpg" alt="Espetos" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-corpo"><h3>Espetos e brasa</h3><p>Simples ou completos, direto da brasa.</p></div>
+      </article>
+      <article class="card">
+        <!-- 📷 fotos/burger.jpg -->
+        <figure class="foto" data-rotulo="Foto do burger"><img src="fotos/burger.jpg" alt="Burger artesanal" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-corpo"><h3>Burgers artesanais</h3><p>Pra quem quer um lanche caprichado.</p></div>
+      </article>
+      <article class="card">
+        <!-- 📷 fotos/pasteis.jpg -->
+        <figure class="foto" data-rotulo="Foto dos pastéis"><img src="fotos/pasteis.jpg" alt="Pastéis" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-corpo"><h3>Pastéis e tira-gostos</h3><p>Os pastéis estão entre os mais elogiados pelos clientes.</p></div>
+      </article>
+      <article class="card">
+        <!-- 📷 fotos/quentinhas.jpg -->
+        <figure class="foto" data-rotulo="Foto das quentinhas"><img src="fotos/quentinhas.jpg" alt="Quentinhas" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-corpo"><h3>Quentinhas</h3><p>O almoço caseiro pra levar ou receber em casa.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="secao" id="delivery" style="padding-top:0">
+  <div class="container">
+    <div class="delivery">
+      <div>
+        <h2>Bateu a fome? <span class="script">A gente leva!</span></h2>
+        <p>Veja o cardápio completo com preços e faça seu pedido online em poucos cliques. Se preferir, chama no WhatsApp.</p>
+        <div class="hero-botoes">
+          <a class="btn btn-cafe" href="https://pedido.anota.ai/loja/sabornordestino" target="_blank" rel="noopener">
+            <svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>Ver cardápio e pedir
+          </a>
+          <a class="btn btn-zap" href="https://wa.me/5586999749723?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">
+            <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="info-del">
+        <div>Pedido mínimo<strong>R$ 20,00</strong></div>
+        <div>Também tem<strong>Para viagem</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESPAÇO -->
+<section class="secao" id="espaco" style="padding-top:0">
+  <div class="container">
+    <p class="olho">Nosso espaço</p>
+    <h2>Dois ambientes pra te <span class="script">receber bem</span></h2>
+    <p class="intro">Escolha o seu cantinho: no friozinho do ar-condicionado ou ao ar livre.</p>
+    <div class="espaco">
+      <article class="amb">
+        <!-- 📷 fotos/climatizado.jpg -->
+        <figure class="foto" data-rotulo="Foto do salão climatizado"><img src="fotos/climatizado.jpg" alt="Espaço climatizado" loading="lazy" onerror="this.remove()"></figure>
+        <div class="amb-corpo"><span aria-hidden="true">❄️</span><div><h3>Espaço climatizado</h3><p>Mais conforto pra sua refeição, longe do calor de Teresina.</p></div></div>
+      </article>
+      <article class="amb">
+        <!-- 📷 fotos/externo.jpg -->
+        <figure class="foto" data-rotulo="Foto da área externa"><img src="fotos/externo.jpg" alt="Espaço externo" loading="lazy" onerror="this.remove()"></figure>
+        <div class="amb-corpo"><span aria-hidden="true">⛱️</span><div><h3>Espaço externo</h3><p>Mesas ao ar livre com guarda-sóis, um ambiente agradável pra aproveitar a noite.</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="secao avaliacoes">
+  <div class="container aval-grid">
+    <div class="nota-grande">
+      <strong>4,6</strong>
+      <span class="estrelas" aria-hidden="true">★★★★★</span>
+      <span>873 avaliações no Google</span>
+    </div>
+    <div>
+      <p class="olho">O que dizem os clientes</p>
+      <h2 style="font-size:clamp(2.3rem,5.4vw,3.7rem)">Quem prova, <span class="script" style="color:var(--sol)">volta</span></h2>
+      <div class="chips">
+        <span>Comida de qualidade</span><span>Pastéis</span><span>Grelhados</span>
+        <span>Self-service à vontade</span><span>Preço justo</span><span>Atendimento atencioso</span><span>Cerveja gelada</span>
+      </div>
+      <p class="fonte">Resumo dos pontos mais citados nas avaliações públicas do Google.</p>
+      <a class="btn btn-laranja" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Sabor+Nordestino+Parque+Piau%C3%AD+Teresina" target="_blank" rel="noopener">Ler as avaliações</a>
+    </div>
+  </div>
+</section>
+
+<!-- HORÁRIO E LOCAL -->
+<section class="secao" id="horario">
+  <div class="container">
+    <p class="olho">Horário e endereço</p>
+    <h2>Vem pro <span class="script">Parque Piauí</span></h2>
+    <div class="info-grid">
+      <div class="cartao">
+        <h3>Horário</h3>
+        <table class="horarios">
+          <thead><tr><th>Dia</th><th>Almoço</th><th>Jantar</th></tr></thead>
+          <tbody>
+            <tr data-dia="1"><td>Segunda</td><td class="fechado" colspan="2">Fechado</td></tr>
+            <tr data-dia="2"><td>Terça</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+            <tr data-dia="3"><td>Quarta</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+            <tr data-dia="4"><td>Quinta</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+            <tr data-dia="5"><td>Sexta</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+            <tr data-dia="6"><td>Sábado</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+            <tr data-dia="0"><td>Domingo</td><td>10h30–14h20</td><td>17h–23h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cartao">
+        <h3>Onde fica</h3>
+        <div class="contatos">
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Quadra 115, 10-B</strong><span>Parque Piauí, Teresina - PI · CEP 64025-430</span></div></div>
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><div><strong>WhatsApp</strong><a href="https://wa.me/5586999749723" target="_blank" rel="noopener">(86) 99974-9723</a></div></div>
+          
+          <div class="contato"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg><div><strong>Instagram</strong><a href="https://www.instagram.com/sabornordestinothe_/" target="_blank" rel="noopener">@sabornordestinothe_</a></div></div>
+        </div>
+        <a class="btn btn-cafe" href="https://www.google.com/maps/dir/?api=1&destination=Restaurante+Sabor+Nordestino+Parque+Piau%C3%AD+Teresina" target="_blank" rel="noopener">Abrir rota no Google Maps</a>
+        <div class="mapa">
+          <iframe title="Mapa do Restaurante Sabor Nordestino" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=-5.1461152,-42.785694&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chamada">
+  <div class="container">
+    <h2>Venha viver <span class="script">bons momentos</span> com a gente</h2>
+    <p>Boa comida, boas histórias.</p>
+    <div class="hero-botoes">
+      <a class="btn btn-laranja" href="https://pedido.anota.ai/loja/sabornordestino" target="_blank" rel="noopener">Pedir delivery</a>
+      <a class="btn btn-zap" href="https://wa.me/5586999749723?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div>
+      <a class="marca" href="#inicio"><span class="cacto" aria-hidden="true">🌵</span><span class="marca-texto"><span class="marca-sabor">Sabor</span><span class="marca-nome">Nordestino</span></span></a>
+      <p>Quadra 115, 10-B · Parque Piauí · Teresina - PI</p>
+      <p>Terça a domingo · Almoço 10h30–14h20 · Jantar 17h–23h</p>
+    </div>
+    <div style="text-align:right">
+      <p><a href="https://www.instagram.com/sabornordestinothe_/" target="_blank" rel="noopener">Instagram</a> · <a href="https://pedido.anota.ai/loja/sabornordestino" target="_blank" rel="noopener">Delivery</a> · <a href="https://wa.me/5586999749723" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p>© <span id="ano">2026</span> Restaurante Sabor Nordestino</p>
+      <p class="credito">Site desenvolvido por Sites do Mateus</p>
+    </div>
+  </div>
+</footer>
+
+<a class="zap-flutuante" href="https://wa.me/5586999749723?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg class="i" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+</a>
+
+<script>
+(function () {
+  var FUSO = 'America/Fortaleza';
+  var T = [[10.5, 14 + 20/60], [17, 23]];
+  // Turnos por dia (0 = domingo). Segunda fechado.
+  var HORARIO = {0:T, 1:null, 2:T, 3:T, 4:T, 5:T, 6:T};
+  var NOMES = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var p = {};
+  new Intl.DateTimeFormat('en-US', {timeZone:FUSO, weekday:'short', hour:'2-digit', minute:'2-digit', hourCycle:'h23'})
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var dia = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  var hora = (+p.hour % 24) + (+p.minute) / 60;
+  function h(n) { var hh = Math.floor(n), mm = Math.round((n - hh) * 60); return hh + 'h' + (mm ? (mm < 10 ? '0' + mm : mm) : ''); }
+  var hoje = HORARIO[dia], texto = null, classe = 'fechado';
+  if (hoje) {
+    for (var k = 0; k < hoje.length; k++) {
+      var t = hoje[k];
+      if (hora >= t[0] && hora < t[1]) { classe = 'aberto'; texto = 'Aberto agora · ' + (k === 0 ? 'almoço' : 'jantar') + ' até ' + h(t[1]); break; }
+      if (hora < t[0]) { texto = 'Fechado agora · abre hoje às ' + h(t[0]); break; }
+    }
+  }
+  if (!texto) {
+    for (var i = 1; i < 8; i++) { var d = (dia + i) % 7; if (HORARIO[d]) { texto = 'Fechado agora · abre ' + (i === 1 ? 'amanhã' : NOMES[d]) + ' às ' + h(HORARIO[d][0][0]); break; } }
+  }
+  var st = document.getElementById('status');
+  st.classList.add(classe);
+  document.getElementById('status-texto').textContent = texto;
+  var linha = document.querySelector('[data-dia="' + dia + '"]');
+  if (linha) linha.classList.add('hoje');
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
